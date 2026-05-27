@@ -1,0 +1,24 @@
+K M Srujana - Aspiring Software Developer
+
+Professional Summary:
+- Passionate fresher developer focused on web development and AI-inspired solutions.
+- Strong interest in modern UI design, responsive development, and collaborative delivery.
+- Fast learner with a positive attitude toward teamwork and problem-solving.
+
+Skills:
+- HTML, CSS, Bootstrap
+- JavaScript, PHP, MySQL
+- Python, Flutter, GitHub
+- UI/UX fundamentals, responsive design
+
+Projects:
+- Bakery Website with admin dashboard and order management.
+- Local Job Portal with employer and applicant workflows.
+- AI-based student project with a responsive interface.
+
+Achievements:
+- Completed web development certifications and workshops.
+- Participated in technical events and collaborative learning sessions.
+
+Contact:
+Email: srujanakm@example.com
